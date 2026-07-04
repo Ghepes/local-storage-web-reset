@@ -1,0 +1,21 @@
+{
+    "name": "local-storage-wromo-guard",
+    "version": "1.0.0",
+  "description": "A universal uid local storage guard for handling authentication state. By Ghepes - with ❤️ for Wromo and the web.",
+  "main": "index.js",
+  "unpkg": "wromo-guard.js",
+  "jsdelivr": "wromo-guard.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ghepes/local-storage-wromo-guard.git"
+  },
+  "keywords": [
+    "local-storage",
+    "guard",
+    "security",
+    "uid",
+    "widget"
+  ],
+  "author": "Ghepes",
+  "license": "MIT"
+}
