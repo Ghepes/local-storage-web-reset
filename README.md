@@ -31,7 +31,7 @@ Add to cod dashbord :
 SCRIPT CODE PAGE BODY or HEAD
 ````
 <script 
-    src="https://cdn.domeniul-tau.com/local-storage-wromo-guard/wromo-guard.js" 
+    src="https://cdn.jsdelivr.net/npm/local-storage-wromo-guard@1.0.0/wromo-guard.js" 
     data-login-url="https://xyz.mydomain.com/login/"
     data-timeout="8000">
 </script>
