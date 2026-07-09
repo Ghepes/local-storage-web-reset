@@ -25,16 +25,17 @@ If the UID is correct: The fetch succeeds, the application reaches that line of 
 If the UID is false (hacker): The fetch fails, execution jumps directly to catch (error), and that line of code is never executed again. Because the CDN script did not receive the "signal", it continues its countdown and kicks the user out at the end of the 8 seconds.
 
 # Simple js tool to send user to login if UID not correct:
+It's perfectly integrated into the user dashboard - so if they try to inject or change their ID and it's incorrect, they're automatically sent to the login page.
 
-
-Add to cod dashbord :
+Add to cod user dashbord :
 SCRIPT CODE PAGE BODY or HEAD
 ````
 <script 
-    src="https://cdn.jsdelivr.net/npm/local-storage-wromo-guard@1.0.0/wromo-guard.js" 
+    src="https://cdn.jsdelivr.net/npm/local-storage-wromo-guard@1.0.1/wromo-guard.js" 
     data-login-url="https://xyz.mydomain.com/login/"
     data-timeout="8000">
 </script>
+
 ````
 
 
